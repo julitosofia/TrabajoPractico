@@ -1,0 +1,11 @@
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\bin\Debug\TrabajoPracticoBLL.dll
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\bin\Debug\TrabajoPracticoBLL.pdb
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\bin\Debug\TrabajoPracticoBE.dll
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\bin\Debug\TrabajoPracticoDAL.dll
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\bin\Debug\TrabajoPracticoBE.pdb
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\bin\Debug\TrabajoPracticoDAL.pdb
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\obj\Debug\TrabajoPracticoBLL.csproj.AssemblyReference.cache
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\obj\Debug\TrabajoPracticoBLL.csproj.CoreCompileInputs.cache
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\obj\Debug\TrabajoP.334A78A8.Up2Date
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\obj\Debug\TrabajoPracticoBLL.dll
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBLL\obj\Debug\TrabajoPracticoBLL.pdb

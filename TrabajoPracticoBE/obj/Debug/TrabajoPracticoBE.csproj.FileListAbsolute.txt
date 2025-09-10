@@ -1,0 +1,6 @@
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBE\bin\Debug\TrabajoPracticoBE.dll
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBE\bin\Debug\TrabajoPracticoBE.pdb
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBE\obj\Debug\TrabajoPracticoBE.csproj.AssemblyReference.cache
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBE\obj\Debug\TrabajoPracticoBE.csproj.CoreCompileInputs.cache
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBE\obj\Debug\TrabajoPracticoBE.dll
+D:\ejercicios\TrabajoPractico\TrabajoPracticoBE\obj\Debug\TrabajoPracticoBE.pdb

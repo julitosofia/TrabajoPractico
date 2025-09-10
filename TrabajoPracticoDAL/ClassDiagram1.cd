@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TrabajoPracticoDAL.Class1" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Class1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabajoPracticoDAL.ConexionDAL" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ConexionDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabajoPracticoDAL.PersonaDAL" Collapsed="true">
+    <Position X="0.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAAEAAAAAAAAAAAAAAAAAAAEAAACgAAAAAAAAA=</HashCode>
+      <FileName>PersonaDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabajoPracticoDAL.NacionalidadDAL" Collapsed="true">
+    <Position X="0.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAABAAgAAACAAAAAAIAIAAAAAAQAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NacionalidadDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabajoPracticoDAL.ProfesionDAL" Collapsed="true">
+    <Position X="0.5" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABEAAAAAAJAAAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>ProfesionDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
