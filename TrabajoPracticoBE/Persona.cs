@@ -12,7 +12,7 @@ namespace TrabajoPracticoBE
         public string Apellido { get; set; }
         public int Edad {  get; set; }
         public string Sexo { get; set; }
-        public int IdProfesion {  get; set; }
-        public int IdNacionalidad { get; set; }
+        public ProfesionBE IdProfesion {  get; set; }
+        public NacionalidadBE IdNacionalidad { get; set; }
     }
 }

@@ -223,8 +223,14 @@ namespace TrabajoPractico
                 persona.Edad = int.Parse(txtEdad.Text);
                 persona.Sexo = cmbSexo.SelectedItem.ToString();
 
-                persona.IdNacionalidad = (int)cmbIdNacionalidad.SelectedValue;
-                persona.IdProfesion = (int)cmbIdProfesion.SelectedValue;
+                persona.IdNacionalidad = new NacionalidadBE
+                {
+                    IdNacionalidad = (int)cmbIdNacionalidad.SelectedValue
+                };
+                persona.IdProfesion = new ProfesionBE
+                {
+                    IdProfesion = (int)cmbIdProfesion.SelectedValue
+                };
 
                 _personaBLL.AgregarPersona(persona);
                 MessageBox.Show("Persona agregada con exito.");
@@ -250,8 +256,8 @@ namespace TrabajoPractico
                 persona.Edad = int.Parse(txtEdad.Text);
                 persona.Sexo = cmbSexo.SelectedItem.ToString();
 
-                persona.IdNacionalidad = (int)cmbIdNacionalidad.SelectedValue;
-                persona.IdProfesion = (int)cmbIdProfesion.SelectedValue;
+                persona.IdNacionalidad = new NacionalidadBE { IdNacionalidad = (int)cmbIdNacionalidad.SelectedValue };
+                persona.IdProfesion = new ProfesionBE { IdProfesion = (int)cmbIdProfesion.SelectedValue };
 
                 _personaBLL.ModificarPersona(persona);
                 MessageBox.Show("Persona modificada con exito.");

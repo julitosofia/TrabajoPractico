@@ -64,5 +64,12 @@ namespace TrabajoPractico
 
             }
         }
+
+        private void btnVolver_Click(object sender, EventArgs e)
+        {
+            Form1 principal = new Form1();
+            principal.Show();
+            this.Close();
+        }
     }
 }

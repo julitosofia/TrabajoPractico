@@ -39,6 +39,7 @@
             this.lblProfesionConMenosPersonas = new System.Windows.Forms.Label();
             this.lblProfesionConMasPersonas = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.lblEdadMin = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
@@ -48,7 +49,7 @@
             this.groupBox3 = new System.Windows.Forms.GroupBox();
             this.label7 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
-            this.lblEdadMin = new System.Windows.Forms.Label();
+            this.btnVolver = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCantPerPorNacionalidad)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvCantidadPersonasPorProfesion)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPromEdadPorNacionalidad)).BeginInit();
@@ -160,6 +161,15 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Resumen Personas";
             // 
+            // lblEdadMin
+            // 
+            this.lblEdadMin.AutoSize = true;
+            this.lblEdadMin.Location = new System.Drawing.Point(184, 120);
+            this.lblEdadMin.Name = "lblEdadMin";
+            this.lblEdadMin.Size = new System.Drawing.Size(35, 13);
+            this.lblEdadMin.TabIndex = 6;
+            this.lblEdadMin.Text = "label8";
+            // 
             // label3
             // 
             this.label3.AutoSize = true;
@@ -249,14 +259,15 @@
             this.label6.TabIndex = 10;
             this.label6.Text = "Profesion con mas personas:";
             // 
-            // lblEdadMin
+            // btnVolver
             // 
-            this.lblEdadMin.AutoSize = true;
-            this.lblEdadMin.Location = new System.Drawing.Point(184, 120);
-            this.lblEdadMin.Name = "lblEdadMin";
-            this.lblEdadMin.Size = new System.Drawing.Size(35, 13);
-            this.lblEdadMin.TabIndex = 6;
-            this.lblEdadMin.Text = "label8";
+            this.btnVolver.Location = new System.Drawing.Point(56, 188);
+            this.btnVolver.Name = "btnVolver";
+            this.btnVolver.Size = new System.Drawing.Size(75, 23);
+            this.btnVolver.TabIndex = 13;
+            this.btnVolver.Text = "Volver";
+            this.btnVolver.UseVisualStyleBackColor = true;
+            this.btnVolver.Click += new System.EventHandler(this.btnVolver_Click);
             // 
             // FormEstadisticas
             // 
@@ -264,6 +275,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.DeepSkyBlue;
             this.ClientSize = new System.Drawing.Size(946, 450);
+            this.Controls.Add(this.btnVolver);
             this.Controls.Add(this.groupBox3);
             this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
@@ -309,5 +321,6 @@
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label lblEdadMin;
+        private System.Windows.Forms.Button btnVolver;
     }
 }
